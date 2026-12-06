@@ -57,7 +57,7 @@ Leave that process running, start the preview in another terminal, and choose **
 
 ## Evidence and delivery
 
-- Sixteen core/lifecycle tests cover bounds, integrity, full read sets and helper bytecode verification.
+- Sixteen core/lifecycle tests and four fork-readiness checks cover bounds, integrity, full read sets and helper bytecode verification.
 - Nineteen integration checks exercised the actual deployed-registry path on a local X Layer fork, including grants, revocation, expiry, manifest/fallback drift, ownership transfer and binding checks.
 - An earlier10-check experiment additionally demonstrated a traced mid-batch failure rolling back the first successful internal write, and ordinary separate writes exposing mixed state.
 - Actual browser testing exercised WebMCP proposals, semantic previews, stale rejection, refresh/reapproval, successful fork application/readback, and conditional undo.

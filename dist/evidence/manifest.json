@@ -33,6 +33,11 @@
       "bytes": 2384
     },
     {
+      "path": "native-tests-session.json",
+      "sha256": "c12fe23935bafa32276519783b3976dde102379fa848ed61fe4e257c9d5661ba",
+      "bytes": 8148
+    },
+    {
       "path": "native-tests.json",
       "sha256": "b4204118cbc385aa2d813d0290eabfbac1567f63e7dec6c642968670414a6156",
       "bytes": 2794
@@ -48,5 +53,9 @@
   "executionNotes": [
     "Rawbrowserreceiptlog retains a timedout localfork attempt. Fresh root-ownedfork rerun confirmed finalartifact applyandundo. No mainnetwrites.",
     "Ownforkharnessnow refuses occupiedport and bounds upstreamRPC waits; localfork availability is not production infrastructure."
-  ]
+  ],
+  "sessionProvenance": {
+    "native-tests.json": "Its tests/artifacts/fork-session.json hash refers to the original immutable snapshot preserved as native-tests-session.json (also source commit221358142c10a615d4eac29ceb37e459b6d7c29f).",
+    "final-native-session.json": "Later root-owned rerun of all19checks; current source tests/artifacts/fork-session.json. Same source and contract, different local block hashes. Rawreports remain unchanged."
+  }
 }
