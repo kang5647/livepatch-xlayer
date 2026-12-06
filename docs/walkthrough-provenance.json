@@ -1,0 +1,32 @@
+{
+  "format": "Edited still-screen-capture walkthrough, captions, no generated UI or invented transactions",
+  "seconds": 124,
+  "shots": [
+    {
+      "source": "06-final-native-proposal.jpg",
+      "sha256": "ddf4e19d8499ee4b6adb70fd35359916bb2de928cad4e37af08f5ee11a927ac4",
+      "duration": 16
+    },
+    {
+      "source": "07-final-stale-rejected.jpg",
+      "sha256": "20a5c54249bd16490ba92e779477cf6bca7ba872ab8b3129b053acea25124257",
+      "duration": 14
+    },
+    {
+      "source": "08-final-retained-conflict.jpg",
+      "sha256": "0622c67a5ab55f8adb2387e022a21a3ee621f64cbb03e0eaf671e9c9e92ca3bf",
+      "duration": 14
+    },
+    {
+      "source": "09-final-applied.jpg",
+      "sha256": "dffa6228feca02a4afb6d33a8507867e52302b31eda1fb5941bc7635781e2759",
+      "duration": 14
+    },
+    {
+      "source": "10-final-undo.jpg",
+      "sha256": "7583187434f59bfde3a428caff312dcff20a8fcd798c5f966a8775991c61f6f0",
+      "duration": 12
+    }
+  ],
+  "videoSha256": "bdbf3565ec574011d8a4a90726cd38375a3186c9ef7a21667265726f70d5f89c"
+}

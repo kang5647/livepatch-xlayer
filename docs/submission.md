@@ -1,6 +1,6 @@
 # Submission draft for user review
 
-Status: not submitted. Official authenticated form fields and required team details have not been inspected. This copy describes the implemented scope; it is not a completed form.
+Status: ready for content review, not submitted. This is a deterministic TapeOut developer-tool submission hypothesis, not a qualified AI-pipeline winner: the mandatory AI advantage gate failed, and that policy is unchanged. Official authenticated form fields and required team details have not been inspected. This copy describes the implemented scope; it is not a completed form.
 
 **Project:** Livepatch
 
@@ -40,13 +40,13 @@ V1 supports complete1–8file text apps,256KiB original and projected content, w
 
 Reach existing DeWEB maintainers through public TapeOut developer communities, publishing-tool users and the documented release-consistency discussion. The product can work without a partner integration. Start with a free portable editor/helper; test paid team workflows, managed checks and support only if repeated update use justifies them. No customers, willingness to pay, revenue, outreach or retention have been established.
 
-## Remaining submission fields
+## Submission assets and remaining fields
 
-- Working judge-accessible URL: pending final verified publication.
-- Public source URL: pending publication.
-- Demo video: pending; media stays outside Git and is hosted separately.
+- Working judge-accessible URL: https://livepatch-xlayer-2026.lunarmouse9.chatgpt.site (public audience, browser trial verified).
+- Public source URL: https://github.com/kang5647/livepatch-xlayer.
+- Demo video: https://github.com/kang5647/livepatch-xlayer/releases/tag/review-2026-12-06 — 2:04 edited screen-capture walkthrough of actual local-fork tests; clearly labeled synthetic fixture and no mainnet writes. Video binaries are release assets outside Git history.
 - Mainnet helper/fixture deployment: not performed; local-fork evidence must remain labeled.
 - Team/contact/eligibility and any recipient wallet: required facts still to be supplied if the official form asks.
 - Final form review and binding terms: awaiting user review; no submission authorization implied by this draft.
 
-The official page currently lists a provisional deadline of7December2026 at23:59UTC, equivalent to8December2026 at07:59Singapore. Recheck before the final submission.
+The official page, rechecked6December2026, lists a provisional deadline of7December2026 at23:59UTC, equivalent to8December2026 at07:59Singapore. Recheck before the final submission.

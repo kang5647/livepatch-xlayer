@@ -12,6 +12,8 @@ A publisher operating on BSC, X Layer and Base [reported production mixed-versio
 
 Livepatch targets small existing apps, rather than introducing a token or storing a receipt for an offchain task. Removing X Layer or TapeOut prevents the core outcome: changing those actual owner-controlled onchain files under a transaction-enforced precondition.
 
+Review the [public application](https://livepatch-xlayer-2026.lunarmouse9.chatgpt.site), [test evidence](https://livepatch-xlayer-2026.lunarmouse9.chatgpt.site/evidence.html), [submission draft](docs/submission.md), and [2:04 walkthrough](https://github.com/kang5647/livepatch-xlayer/releases/tag/review-2026-12-06). The walkthrough uses edited actual screen captures, not an uninterrupted live recording.
+
 ## Run
 
 Node22+ is required.
@@ -23,6 +25,8 @@ npm run dev
 ```
 
 Open `http://127.0.0.1:4175`. The local example is explicitly offchain and cannot be published as a mainnet target. Ordinary browsers support manual JSON patch import. A browser supporting this page's WebMCP interface can let its existing assistant read source and propose replacements. There is no embedded model, API key or pretend chat response.
+
+For a read-only mainnet source check, enter `6.2.272` (Forgeout). This is a third-party site, not our customer or property. Source hashes can be checked without executing its code. Only its current owner could publish; most of its files exceed the edit budget.
 
 For an actual isolated native rehearsal:
 

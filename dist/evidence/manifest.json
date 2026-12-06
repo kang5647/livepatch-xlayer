@@ -1,5 +1,5 @@
 {
-  "recordedAt": "2026-12-06T14:12:53.536978+00:00",
+  "recordedAt": "2026-12-06T14:18:44.404090+00:00",
   "network": "Writes only on local XLayerfork; actual mainnetreads only",
   "artifacts": [
     {
@@ -8,9 +8,19 @@
       "bytes": 32833
     },
     {
+      "path": "browser-mainnet-read.json",
+      "sha256": "6b120e18de37dd116c4724cd2853df040421b8a24b01bdeb240a670168a735c0",
+      "bytes": 2146
+    },
+    {
       "path": "browser-receipts.jsonl",
-      "sha256": "81d27b329429183789177047b6008c945194cda80a5b51fd17ae6a2067949871",
-      "bytes": 39816
+      "sha256": "33a293cfdcdfcf7acb79f658d728ca381745307b239e76d3394d6f80bd009acb",
+      "bytes": 80198
+    },
+    {
+      "path": "final-native-session.json",
+      "sha256": "c75625e41c5f2cd580c9e8965a3640dff01d3e8ece874d78913933036b16a3d4",
+      "bytes": 7970
     },
     {
       "path": "large-source-test.json",
@@ -34,5 +44,9 @@
     "AI genericbaselineequalorbetter; no superiority or effort claim",
     "RealForgeoutcompatibility is not consent or demand",
     "Registry upgrade governance trusted; no external security audit"
+  ],
+  "executionNotes": [
+    "Rawbrowserreceiptlog retains a timedout localfork attempt. Fresh root-ownedfork rerun confirmed finalartifact applyandundo. No mainnetwrites.",
+    "Ownforkharnessnow refuses occupiedport and bounds upstreamRPC waits; localfork availability is not production infrastructure."
   ]
 }
