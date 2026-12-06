@@ -1,0 +1,21 @@
+{
+  "name": "Workshop planner",
+  "provenance": "OriginalMITteam-authoredlocalfixture. NotanactualcustomerorXLayerdeployment.",
+  "files": [
+    {
+      "path": "index.html",
+      "content": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>Workshop seats with an explicit waitlist</title><main><h1>Workshop seats with an explicit waitlist</h1><form id=\"form\"><label>Seats already taken <input id=\"used\" type=\"number\" value=\"10\"></label><label>Seats requested <input id=\"requested\" type=\"number\" value=\"3\"></label><button>Check</button></form><output id=\"result\" aria-live=\"polite\"></output></main><script type=\"module\">import {evaluate} from \"./app.js\"; const config=await (await fetch(\"./config.json\")).json();document.getElementById(\"form\").addEventListener(\"submit\",e=>{e.preventDefault();document.getElementById(\"result\").textContent=JSON.stringify(evaluate({used:Number(document.getElementById(\"used\").value),requested:Number(document.getElementById(\"requested\").value)},config));});</script></html>\n",
+      "mime": "text/html"
+    },
+    {
+      "path": "app.js",
+      "content": "export function evaluate(input, config) {\n  const {used, requested}=input;\n  if (![used, requested].every(Number.isInteger)||used<0||requested<1||used>config.capacity) return {status:'invalid'};\n  return {status:used+requested<=config.capacity?'available':'full'};\n}\n",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "config.json",
+      "content": "{\n  \"schema\": 1,\n  \"capacity\": 12\n}\n",
+      "mime": "application/json"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-06T13:59:40.028599+00:00",
+  "core_tests": "10/10 passed",
+  "native_tests": [
+    {
+      "name": "own native fixture grant and whole-site patch",
+      "pass": true,
+      "gas": "401819"
+    },
+    {
+      "name": "compiled runtime immutable context verification",
+      "pass": true
+    },
+    {
+      "name": "unchanged dependency drift rejects",
+      "pass": true
+    },
+    {
+      "name": "added unreviewed path rejects",
+      "pass": true
+    },
+    {
+      "name": "fallback drift rejects",
+      "pass": true
+    },
+    {
+      "name": "ttl0 revokes actual registry grant",
+      "pass": true
+    },
+    {
+      "name": "expired operator grant rejects",
+      "pass": true
+    },
+    {
+      "name": "renewed explicit grant restores bounded apply",
+      "pass": true
+    },
+    {
+      "name": "omitted full-site file rejects",
+      "pass": true
+    },
+    {
+      "name": "wrong caller rejects",
+      "pass": true
+    },
+    {
+      "name": "former owner rejected after transfer",
+      "pass": true
+    },
+    {
+      "name": "container binding mismatch rejects deployment",
+      "pass": true
+    },
+    {
+      "name": "native poststate32769rejects with tiny old target",
+      "pass": true
+    },
+    {
+      "name": "native poststate32768 accepted and remains supported",
+      "pass": true,
+      "gas": "2348982"
+    }
+  ],
+  "target": {
+    "cpu": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+    "tokenId": "13",
+    "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b"
+  },
+  "helper": "0x7969c5eD335650692Bc04293B07F5BF2e7A673C0",
+  "rpc": "http://127.0.0.1:18458",
+  "trust": "Local fork only; registry remains upgradeable and trusted.",
+  "hashes": {
+    "contracts/LivePatch.sol": "c8403e97354aabfc3e5d30dd9d0c9d765f4402a2ab999c838a372d9534c9b5b5",
+    "dist/core.js": "f5496905bab8614b4cd74fd15486c4dd81de0c7feaf0ae214bfd19ecf6fb9200",
+    "dist/LivePatch.artifact.json": "d0bbbe6b62933c05f54ea289d2989b2d69cd8af10f6eff5e39dc562dea56b99c",
+    "tests/artifacts/fork-session.json": "eb9d23e356c39306c6e8b9b36c234527eef4f918c54bd78a9e99b09374bd5efb"
+  }
+}

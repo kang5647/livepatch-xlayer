@@ -1,0 +1,38 @@
+{
+  "recordedAt": "2026-12-06T14:12:53.536978+00:00",
+  "network": "Writes only on local XLayerfork; actual mainnetreads only",
+  "artifacts": [
+    {
+      "path": "ai-comparison.json",
+      "sha256": "bc5fc48226962718e270c56150d626cf0fbac631af5076c4da6351237fa94d6e",
+      "bytes": 32833
+    },
+    {
+      "path": "browser-receipts.jsonl",
+      "sha256": "81d27b329429183789177047b6008c945194cda80a5b51fd17ae6a2067949871",
+      "bytes": 39816
+    },
+    {
+      "path": "large-source-test.json",
+      "sha256": "4bbfb8e4359f3583ff166d049fba329276b38b39c55bab2a114a8364eceee68d",
+      "bytes": 1727
+    },
+    {
+      "path": "native-eligibility.json",
+      "sha256": "b61ef0ef398ea6a6ffec1dec814db36ceb5376fbf0f64a9073ea22e77bab0518",
+      "bytes": 2384
+    },
+    {
+      "path": "native-tests.json",
+      "sha256": "b4204118cbc385aa2d813d0290eabfbac1567f63e7dec6c642968670414a6156",
+      "bytes": 2794
+    }
+  ],
+  "limits": [
+    "No mainnet Livepatch deployment",
+    "No customer interviews/adoption/revenue",
+    "AI genericbaselineequalorbetter; no superiority or effort claim",
+    "RealForgeoutcompatibility is not consent or demand",
+    "Registry upgrade governance trusted; no external security audit"
+  ]
+}

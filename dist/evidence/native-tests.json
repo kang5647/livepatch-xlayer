@@ -1,0 +1,107 @@
+{
+  "checked_at": "2026-12-06T14:11:38.138944+00:00",
+  "core_tests": "12/12 passed",
+  "native_tests": [
+    {
+      "name": "own native fixture grant and whole-site patch",
+      "pass": true,
+      "gas": "401912"
+    },
+    {
+      "name": "compiled runtime immutable context verification",
+      "pass": true
+    },
+    {
+      "name": "unchanged dependency drift rejects",
+      "pass": true
+    },
+    {
+      "name": "added unreviewed path rejects",
+      "pass": true
+    },
+    {
+      "name": "fallback drift rejects",
+      "pass": true
+    },
+    {
+      "name": "ttl0 revokes actual registry grant",
+      "pass": true
+    },
+    {
+      "name": "expired operator grant rejects",
+      "pass": true
+    },
+    {
+      "name": "renewed explicit grant restores bounded apply",
+      "pass": true
+    },
+    {
+      "name": "omitted full-site file rejects",
+      "pass": true
+    },
+    {
+      "name": "wrong caller rejects",
+      "pass": true
+    },
+    {
+      "name": "former owner rejected after transfer",
+      "pass": true
+    },
+    {
+      "name": "container binding mismatch rejects deployment",
+      "pass": true
+    },
+    {
+      "name": "253955byte sixfile coupled edit supported",
+      "pass": true,
+      "gas": "4001008"
+    },
+    {
+      "name": "large site immediate inverse restores bytes",
+      "pass": true,
+      "gas": "3917552"
+    },
+    {
+      "name": "large90000byte dependency drift rejects",
+      "pass": true
+    },
+    {
+      "name": "native poststate262145rejects with tiny old target",
+      "pass": true
+    },
+    {
+      "name": "native poststate262144 accepted and remains supported",
+      "pass": true,
+      "gas": "5806850"
+    },
+    {
+      "name": "native shrinking original8193 rejects unchanged",
+      "pass": true
+    },
+    {
+      "name": "native shrinking original8192 accepted",
+      "pass": true,
+      "gas": "395394"
+    }
+  ],
+  "target": {
+    "cpu": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+    "tokenId": "13",
+    "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b"
+  },
+  "helper": "0x7969c5eD335650692Bc04293B07F5BF2e7A673C0",
+  "rpc": "http://127.0.0.1:18458",
+  "bounds": {
+    "wholeSiteOldAndResult": 262144,
+    "oldChanged": 8192,
+    "newChanged": 8192,
+    "fileCount": 8
+  },
+  "hashes": {
+    "contracts/LivePatch.sol": "be04db55b74a31f8b1a9f9d2f4f2243b5e85f1c592b3486bdfc9c428eab4c809",
+    "dist/core.js": "62c2d0acd83da4739682513aab41aeb0583f9621569e8221c06c546676ebd8d9",
+    "dist/LivePatch.artifact.json": "a723386bfd2bfddd735f8072a322335f0047c530d9f60ba6a457a3ad13309ae3",
+    "tests/artifacts/fork-session.json": "c12fe23935bafa32276519783b3976dde102379fa848ed61fe4e257c9d5661ba",
+    "tools/fork-demo.mjs": "fdd3a78283ac3bb5f66fa35035984c9979eae347a2940e728daa4bdf3552b644"
+  }
+}

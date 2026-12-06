@@ -1,0 +1,91 @@
+{
+  "checked_at": "2026-12-06T14:01:20.774246+00:00",
+  "core_tests": "12/12 passed",
+  "native_tests": [
+    {
+      "name": "own native fixture grant and whole-site patch",
+      "pass": true,
+      "gas": "401912"
+    },
+    {
+      "name": "compiled runtime immutable context verification",
+      "pass": true
+    },
+    {
+      "name": "unchanged dependency drift rejects",
+      "pass": true
+    },
+    {
+      "name": "added unreviewed path rejects",
+      "pass": true
+    },
+    {
+      "name": "fallback drift rejects",
+      "pass": true
+    },
+    {
+      "name": "ttl0 revokes actual registry grant",
+      "pass": true
+    },
+    {
+      "name": "expired operator grant rejects",
+      "pass": true
+    },
+    {
+      "name": "renewed explicit grant restores bounded apply",
+      "pass": true
+    },
+    {
+      "name": "omitted full-site file rejects",
+      "pass": true
+    },
+    {
+      "name": "wrong caller rejects",
+      "pass": true
+    },
+    {
+      "name": "former owner rejected after transfer",
+      "pass": true
+    },
+    {
+      "name": "container binding mismatch rejects deployment",
+      "pass": true
+    },
+    {
+      "name": "native poststate32769rejects with tiny old target",
+      "pass": true
+    },
+    {
+      "name": "native poststate32768 accepted and remains supported",
+      "pass": true,
+      "gas": "2349087"
+    },
+    {
+      "name": "native shrinking original8193 rejects unchanged",
+      "pass": true
+    },
+    {
+      "name": "native shrinking original8192 accepted",
+      "pass": true,
+      "gas": "395394"
+    }
+  ],
+  "target": {
+    "cpu": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+    "tokenId": "13",
+    "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b"
+  },
+  "helper": "0x7969c5eD335650692Bc04293B07F5BF2e7A673C0",
+  "rpc": "http://127.0.0.1:18458",
+  "bounds": {
+    "wholeSiteOldAndResult": 32768,
+    "oldChanged": 8192,
+    "newChanged": 8192
+  },
+  "hashes": {
+    "contracts/LivePatch.sol": "b79e36fcbc8414f108f4ebd652e02544fd2cabe95cd0eae9582b23eefed33447",
+    "dist/core.js": "5cdc7b25cc7b395f344ceba2320291389bddfed74fd657be9c1c5e48f71ebda9",
+    "dist/LivePatch.artifact.json": "4400b641f813d46df3401fc4f78641b189760e49a1874c9ad55d3c9e373ae037",
+    "tests/artifacts/fork-session.json": "a3c0c16a34a0de10efbd6ff10865a80ff42b72857b16c06e09d44c8ec064d1df"
+  }
+}

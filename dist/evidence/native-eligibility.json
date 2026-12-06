@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-06T14:11:06.473Z",
+  "method": "Read-only actual source bytes with independently recomputed SHA256; NOT executed, previewed, modified or submitted",
+  "source": "https://github.com/davieslennox0/tapeout-forge",
+  "eligible_snapshot": true,
+  "reason": null,
+  "block": {
+    "number": "0x4a3176c",
+    "hash": "0x42406f5e8cc3482faeecea50b492e684e5b9d83655cbb758c4375a39d1fdd9e1",
+    "timestamp": "0x6b156cf8"
+  },
+  "owner": "0x1F4d4B97d9cFD57b2F5CED5b87249ECCa95920E5",
+  "container": "0x43Eb520b45AAEDc24ED4cA3Ab29a6b384CF56956",
+  "oldBytes": 253955,
+  "files": [
+    {
+      "path": "index.html",
+      "size": 22443,
+      "sha256": "0x58794e4fcb044fab7731300228b7c011af6a38ebf932d52c05186ff76bf76452",
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "path": "assets/index-DM88z-8R.js",
+      "size": 126339,
+      "sha256": "0xf6a561f73f065db21173841b936166a91d6a7929c22975c9f6449da1cc05a45b",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "benchmarks.html",
+      "size": 7246,
+      "sha256": "0x94d99d8313c41e61cc7d0114cf2810c088e986851da552df0e637be44e81ac42",
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "path": "assets/main-Da5plE1s.js",
+      "size": 71743,
+      "sha256": "0x8c2daaf901dbe2b096b953f265192195ed55834da95257ab0591671f39547820",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "size": 711,
+      "sha256": "0xd2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0",
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "assets/benchmarks-D2Bw4cN3.js",
+      "size": 25473,
+      "sha256": "0xa6548dff1f18dafb60f0256370c0c08428cfeee5949c4849bfb33555abc7101a",
+      "mime": "text/javascript; charset=utf-8"
+    }
+  ],
+  "eligible_change_paths": [
+    {
+      "path": "benchmarks.html",
+      "oldBytes": 7246,
+      "maximumNewBytes": 8192
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "oldBytes": 711,
+      "maximumNewBytes": 8192
+    }
+  ],
+  "limits": "Individual path mathematical feasibility only; total changed old/new bytes must each<=8192, complete resulting site<=262144. No license/owner authority or actual maintenance demand inferred.",
+  "coreSha256": "62c2d0acd83da4739682513aab41aeb0583f9621569e8221c06c546676ebd8d9"
+}

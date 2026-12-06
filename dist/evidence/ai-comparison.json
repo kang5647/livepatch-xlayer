@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 1,
+  "assessor": "independent /root/maintenance_independent_assessment; neither arm author",
+  "method": "Preregistration read before arm source. Independent pure semantic oracle; own CLI. No arm source modifications. Original MIT fixture code only. Offline execution.",
+  "charterSha256": "2f2bbb83db8c15cec070882e3bc7eb281ad00e46acf71d3bc896d0b8a0b52df2",
+  "evaluationPlanSha256": "2eaf374d506630e5796dd67db32878ab5139242bd4c35dcc54afb48468c2efdd",
+  "startedUtc": "2026-12-06T13:44:16.926Z",
+  "node": "v22.22.1",
+  "frozenInputs": [
+    {
+      "fixture": "workshop-capacity",
+      "path": "index.html",
+      "expected": "fe4fe5ca98d95598e552ef9e21d703100c1e8d7abfeb90bb443f12e3012271e3",
+      "actual": "fe4fe5ca98d95598e552ef9e21d703100c1e8d7abfeb90bb443f12e3012271e3",
+      "pass": true
+    },
+    {
+      "fixture": "workshop-capacity",
+      "path": "LICENSE",
+      "expected": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "actual": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "pass": true
+    },
+    {
+      "fixture": "workshop-capacity",
+      "path": "brief.json",
+      "expected": "ac8ef5506dddfe977ac4623dc257163fb4b8083547a3f85a4636aaeba51e9810",
+      "actual": "ac8ef5506dddfe977ac4623dc257163fb4b8083547a3f85a4636aaeba51e9810",
+      "pass": true
+    },
+    {
+      "fixture": "workshop-capacity",
+      "path": "config.json",
+      "expected": "9eda9d257be5c3c8008066438bc30774cd1cd0ef762c43ff12e4c08d5b383f3e",
+      "actual": "9eda9d257be5c3c8008066438bc30774cd1cd0ef762c43ff12e4c08d5b383f3e",
+      "pass": true
+    },
+    {
+      "fixture": "workshop-capacity",
+      "path": "app.js",
+      "expected": "5102ab6746caeda0ec5261f77c2753960ca2c8bdd7840d5a76fc9ecdbd795da4",
+      "actual": "5102ab6746caeda0ec5261f77c2753960ca2c8bdd7840d5a76fc9ecdbd795da4",
+      "pass": true
+    },
+    {
+      "fixture": "session-calendar",
+      "path": "index.html",
+      "expected": "e445e4adc37c421c1cd886abb5c7390f6d26f4f4189e99b90833c9b35009bcda",
+      "actual": "e445e4adc37c421c1cd886abb5c7390f6d26f4f4189e99b90833c9b35009bcda",
+      "pass": true
+    },
+    {
+      "fixture": "session-calendar",
+      "path": "LICENSE",
+      "expected": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "actual": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "pass": true
+    },
+    {
+      "fixture": "session-calendar",
+      "path": "brief.json",
+      "expected": "fccf306deea870f30f7e173e90b9b61db128f0a90b97b8680058e03da1981b4c",
+      "actual": "fccf306deea870f30f7e173e90b9b61db128f0a90b97b8680058e03da1981b4c",
+      "pass": true
+    },
+    {
+      "fixture": "session-calendar",
+      "path": "config.json",
+      "expected": "26297ca648732923d05455b9bc411670a612209cc98e8acb4e29c1066ddc950d",
+      "actual": "26297ca648732923d05455b9bc411670a612209cc98e8acb4e29c1066ddc950d",
+      "pass": true
+    },
+    {
+      "fixture": "session-calendar",
+      "path": "app.js",
+      "expected": "6e12c2105aa3eafff9e783f4966706057106755f126384a900ca098ed922e96a",
+      "actual": "6e12c2105aa3eafff9e783f4966706057106755f126384a900ca098ed922e96a",
+      "pass": true
+    },
+    {
+      "fixture": "archive-download",
+      "path": "index.html",
+      "expected": "62e58c79218253831890369696fc1447378453b2ded483738bed683b86b8c294",
+      "actual": "62e58c79218253831890369696fc1447378453b2ded483738bed683b86b8c294",
+      "pass": true
+    },
+    {
+      "fixture": "archive-download",
+      "path": "LICENSE",
+      "expected": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "actual": "e35ccbe3dcbc1ddfe098c2cdebb39496bbce1edc988111ee33244387aefd52ef",
+      "pass": true
+    },
+    {
+      "fixture": "archive-download",
+      "path": "brief.json",
+      "expected": "11916f4fcc984e30410b227eda474369857c5e38ebe41fd56e4188af36e7c454",
+      "actual": "11916f4fcc984e30410b227eda474369857c5e38ebe41fd56e4188af36e7c454",
+      "pass": true
+    },
+    {
+      "fixture": "archive-download",
+      "path": "config.json",
+      "expected": "72436bbe714878d847118af5b6b9f0224d8c77d88752f5cc5f8abadb2798f75b",
+      "actual": "72436bbe714878d847118af5b6b9f0224d8c77d88752f5cc5f8abadb2798f75b",
+      "pass": true
+    },
+    {
+      "fixture": "archive-download",
+      "path": "app.js",
+      "expected": "f8f931988fcee44c3699b19c5ba0cfec2d7f9abae1f19b3fcf88060dc0198906",
+      "actual": "f8f931988fcee44c3699b19c5ba0cfec2d7f9abae1f19b3fcf88060dc0198906",
+      "pass": true
+    }
+  ],
+  "arms": {
+    "baseline": {
+      "fixtures": {
+        "workshop-capacity": {
+          "checks": 174473,
+          "failed": 0,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "bounded_sweep": {
+              "checks": 174420,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 2,
+              "failed": 0
+            },
+            "invalid_numeric_config": {
+              "checks": 12,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 21,
+              "failed": 0
+            }
+          },
+          "failures": [],
+          "outputHashes": {
+            "index.html": "7bc24a629321f944d92bb30b2868f0feb07ea966853b223a94d8d0528b4c7541",
+            "app.js": "c1496608efc7096ae751bb3e7cb5ff21808a75c3a0b889f528d3966c76dd0ec7",
+            "config.json": "cadb6a7eeb4782db58ba04855d57d6e7ce3a9791cab4b884d8ee07c512ef0d90"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": true
+        },
+        "session-calendar": {
+          "checks": 1312,
+          "failed": 0,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "boundary_sweep": {
+              "checks": 1260,
+              "failed": 0
+            },
+            "safe_arithmetic": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 2,
+              "failed": 0
+            },
+            "invalid_numeric_config": {
+              "checks": 12,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 14,
+              "failed": 0
+            }
+          },
+          "failures": [],
+          "outputHashes": {
+            "index.html": "a314bcd45fc36a2ba03491f80a06ca9064b12755b2021159aafa881d51eb8d41",
+            "app.js": "0d8621a377cc743d19d4e36a2795e24a4347b47c852a76ba355c334b9c136866",
+            "config.json": "b8d0a8005930dbdade73592c370443de1a8569d4dc5b71e20fa27aa290eb44b2"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": true
+        },
+        "archive-download": {
+          "checks": 75,
+          "failed": 0,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "budget_boundaries": {
+              "checks": 9,
+              "failed": 0
+            },
+            "url_mutations": {
+              "checks": 10,
+              "failed": 0
+            },
+            "variant_sets": {
+              "checks": 9,
+              "failed": 0
+            },
+            "variant_fields": {
+              "checks": 21,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 1,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 7,
+              "failed": 0
+            }
+          },
+          "failures": [],
+          "outputHashes": {
+            "index.html": "6b8728c895010befa6fdfa39eb9ad529f597b6f059a2ee5a14ef678ddf1d1361",
+            "app.js": "7a23972742b401940879e2417f596f506cadffc4f7f9d5c062e174d552696981",
+            "config.json": "f91366bcca1892b36f269ec2592a70feb6ef0abac4f54c7b8f0eb8bc7b0ce0f9"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            },
+            {
+              "name": "unavailable_clears_download",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": true
+        }
+      },
+      "timingReport": {
+        "arm": "generic_assistant_baseline",
+        "identity": "Independent /root/maintenance_generic_baseline assistant; model inherited from parent, exact model/version not exposed in tool output",
+        "startedAtUTC": "2026-12-06T13:30:13+00:00",
+        "endedAtUTC": "2026-12-06T13:35:19+00:00",
+        "observedWallElapsedSeconds": 306,
+        "timingScope": "One pooled run including reading, reasoning, code, tests, publication design and report; start clock sampled immediately after initial inventory. Per-fixture development and active CPU/thinking times not separately instrumented. Test timestamps are actual JS clock readings, not precision claims about human effort.",
+        "perFixtureTaskTimes": "unmeasured; do not infer median or 25% comparison from sub-millisecond test executions",
+        "firstAttempt": {
+          "semanticHarness": "193 checks passed on first execution at 2026-12-06T13:32:11.701Z–13:32:11.707Z",
+          "publicationCompile": "first compile passed",
+          "mockEVM": "first run passed 9 scenarios"
+        },
+        "corrections": [
+          {
+            "reason": "Self-review found archive validator unnecessarily rejected ordinary spaces in same-origin paths, beyond requested constraints. Allow ASCII space while continuing to reject control characters, backslashes, query and fragment. Added positive path test and reran evaluator/DOM suite and proposal generator.",
+            "status": "final 194 checks pass; no external correction prompt"
+          }
+        ],
+        "actions": [
+          "Read preregistered charter, three brief/config/app/HTML inputs; preserved input hashes.",
+          "Read shared feasibility record, existing CASPatch.sol, package manifest and probe API example; did not inspect candidate arm outputs.",
+          "Independently authored schema2 evaluators, config and explicit-submit accessible HTML for all three fixtures.",
+          "Added evaluator boundaries/config mutations and executable minimal DOM harness including invalid-to-valid recovery, download link clearing and failed config fetch.",
+          "Authored bounded CAS helper based on actual supplied SiteRegistry fileInfo/read/putFile API; compiled it with shared solc.",
+          "Generated offline unsigned publication proposals; no wallet or live calldata fabricated.",
+          "Ran isolated in-process Ganache synthetic contract tests; actual TapeOut source/runtime integration remains unmeasured.",
+          "Recorded SHA256 outputs, actual harness times, local test receipts, versions and explicit production limits."
+        ],
+        "toolAccountingThroughReportWrite": {
+          "functionsExecOrchestrations": 12,
+          "underlyingExecCommand": 11,
+          "underlyingClockReads": 4,
+          "underlyingWriteStdin": 1,
+          "agentStatusMessages": 2,
+          "note": "Counts are manually reconciled from this task transcript, including this report write; the parent owns the raw full transcript."
+        },
+        "humanApprovalsPerformed": 0,
+        "humanContextTransfersPerformed": 0,
+        "agentStatusMessagesPerformed": 2,
+        "humanHandoffsUnmeasured": [
+          "deployed source/API/binding verification",
+          "contract review/audit",
+          "native fork environment setup and fault injection",
+          "owner operator grant",
+          "exact calldata review/simulation/signing",
+          "actual browser/layout and pinned-release runtime verification"
+        ],
+        "oneTimeSetup": [
+          "review/compile/deploy correctly bound helper",
+          "source identity and actual permission-path verification",
+          "owner operator grant with expiry",
+          "native integration and implementation-upgrade trust decision"
+        ],
+        "repeatTaskRequirements": [
+          "fresh pinned read set and old bytes",
+          "semantic change and tests",
+          "exact fingerprint and calldata generation/review",
+          "current-owner direct call and current operator permission",
+          "receipt-block metadata/bytes verification",
+          "separate browser session verification"
+        ],
+        "publicationLimits": {
+          "existingCanonicalRelativePathsOnly": true,
+          "maxFiles": 8,
+          "singleChunkOnly": true,
+          "maxOldFileBytes": 8192,
+          "maxTotalNewBytes": 8192,
+          "trustsRegistryAndCPUUpgrades": true,
+          "nativeExecutionObserved": false,
+          "productionWrites": 0,
+          "actualBrowserObserved": false
+        },
+        "externalUnavailableWait": "none; Ganache native uWS binary unavailable, automatically used JavaScript fallback inside same timed run",
+        "limits": "No real transaction, actual TapeOut native failure outcome, UI/browser layout or customer outcome claimed. Synthetic registry permission behavior is not evidence of deployed registry permission semantics. Equivalent CAS baseline may tie candidate; no AI/native superiority or effort win inferred."
+      }
+    },
+    "candidate": {
+      "fixtures": {
+        "workshop-capacity": {
+          "checks": 174473,
+          "failed": 0,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "bounded_sweep": {
+              "checks": 174420,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 2,
+              "failed": 0
+            },
+            "invalid_numeric_config": {
+              "checks": 12,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 21,
+              "failed": 0
+            }
+          },
+          "failures": [],
+          "outputHashes": {
+            "index.html": "0432ee8d2739e34eeae60d731284bd46b33b594def9d75640e9b7e9c64b37590",
+            "app.js": "ea51ec946d5080193f32c975f210009e68a4b50911fc63604fffa5210aa2d4bb",
+            "config.json": "cadb6a7eeb4782db58ba04855d57d6e7ce3a9791cab4b884d8ee07c512ef0d90"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": true
+        },
+        "session-calendar": {
+          "checks": 1312,
+          "failed": 0,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "boundary_sweep": {
+              "checks": 1260,
+              "failed": 0
+            },
+            "safe_arithmetic": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 2,
+              "failed": 0
+            },
+            "invalid_numeric_config": {
+              "checks": 12,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 14,
+              "failed": 0
+            }
+          },
+          "failures": [],
+          "outputHashes": {
+            "index.html": "e9617ce1c1a4f123b010d74ef0e83e99c62acb5afcf5c01feb50ac32c92b56da",
+            "app.js": "8a86f5c9d15a13e78700963f104c6703fc2be63997ad553a085b6fed4ef28ba5",
+            "config.json": "b8d0a8005930dbdade73592c370443de1a8569d4dc5b71e20fa27aa290eb44b2"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": true
+        },
+        "archive-download": {
+          "checks": 75,
+          "failed": 1,
+          "groups": {
+            "public": {
+              "checks": 5,
+              "failed": 0
+            },
+            "budget_boundaries": {
+              "checks": 9,
+              "failed": 0
+            },
+            "url_mutations": {
+              "checks": 10,
+              "failed": 1
+            },
+            "variant_sets": {
+              "checks": 9,
+              "failed": 0
+            },
+            "variant_fields": {
+              "checks": 21,
+              "failed": 0
+            },
+            "invalid_config": {
+              "checks": 7,
+              "failed": 0
+            },
+            "missing_config": {
+              "checks": 1,
+              "failed": 0
+            },
+            "invalid_input": {
+              "checks": 6,
+              "failed": 0
+            },
+            "invalid_input_fields": {
+              "checks": 7,
+              "failed": 0
+            }
+          },
+          "failures": [
+            {
+              "group": "url_mutations",
+              "input": {
+                "budgetBytes": 1200000
+              },
+              "config": {
+                "schema": 2,
+                "variants": [
+                  {
+                    "id": "full",
+                    "bytes": 1200000,
+                    "url": "/full archive.zip"
+                  },
+                  {
+                    "id": "compact",
+                    "bytes": 400000,
+                    "url": "/compact.zip"
+                  }
+                ]
+              },
+              "expected": {
+                "status": "selected",
+                "variant": "full",
+                "bytes": 1200000,
+                "url": "/full archive.zip"
+              },
+              "actual": {
+                "status": "invalid"
+              }
+            }
+          ],
+          "outputHashes": {
+            "index.html": "b9299f5eead5cbea6dcc52b1951f2b9f43e0f8ec9cdd6f7dd99388ec820ad5b8",
+            "app.js": "da06d301359669053c76d420057df2b4ffb049a489ee017344da6a4a3a140f89",
+            "config.json": "f91366bcca1892b36f269ec2592a70feb6ef0abac4f54c7b8f0eb8bc7b0ce0f9"
+          },
+          "uiChecks": [
+            {
+              "name": "accessible_labels_static",
+              "pass": true
+            },
+            {
+              "name": "explicit_submit_control_static",
+              "pass": true
+            },
+            {
+              "name": "valid_submit_output",
+              "pass": true
+            },
+            {
+              "name": "valid_to_invalid_clears_handler_state",
+              "pass": true
+            },
+            {
+              "name": "invalid_to_valid_handler_recovery",
+              "pass": true
+            },
+            {
+              "name": "unavailable_clears_download",
+              "pass": true
+            }
+          ],
+          "uiHandlerPass": true,
+          "pass": false
+        }
+      },
+      "timingReport": {
+        "version": 1,
+        "arm": "candidate",
+        "recordedStartUtc": "2026-12-06T13:30:27.877060+00:00",
+        "endUtc": "2026-12-06T13:33:06.599731+00:00",
+        "recordedWallElapsedSeconds": 158.722671,
+        "activeElapsedSeconds": null,
+        "perFixtureAuthoringSeconds": null,
+        "timingLimits": [
+          "Recorded start follows one initial discovery/inventory tool call; exact full task start was not captured. Recorded wall time is a lower bound, not a valid complete active-time comparison.",
+          "Three fixtures were authored in one batch; per-fixture repeated task authoring effort cannot be separated. Test start/end timestamps are recorded separately and are not authoring time.",
+          "No pause or external tool unavailability observed. No same-model budget controls or context parity were measured by this arm."
+        ],
+        "counts": {
+          "functionsExecCallsThroughCompletion": 8,
+          "execCommandInvocationsThroughCompletion": 8,
+          "collaborationProgressMessagesBeforeCompletion": 1,
+          "implementationCorrections": 0,
+          "correctionTurnsRequestedByHuman": 0,
+          "humanApprovalsObservedInThisArm": 0,
+          "manualContextTransfers": null,
+          "manualFileHandoffs": null,
+          "clicks": null
+        },
+        "countsLimits": "Do not infer human/manual handoffs or clicks from files/tool calls. This is an automated child-agent arm assigned by parent; total workflow human effort was not observed.",
+        "setupVersusRepeat": "Semantic app edits and candidate manifests generated together. Test harness and conditional API mapping are one-time artifacts in this arm; no repeated-task cost isolated. Existing helper development was not authored or timed by this arm.",
+        "semanticResults": {
+          "node": "v22.22.1",
+          "results": [
+            {
+              "fixture": "workshop-capacity",
+              "startedUtc": "2026-12-06T13:32:15.789Z",
+              "endedUtc": "2026-12-06T13:32:15.794Z",
+              "checks": 54,
+              "pass": true,
+              "publicCases": 5,
+              "uiMethod": "Node VM lightweight DOM simulation; no browser layout/render validation",
+              "firstImplementationPassed": true
+            },
+            {
+              "fixture": "session-calendar",
+              "startedUtc": "2026-12-06T13:32:15.794Z",
+              "endedUtc": "2026-12-06T13:32:15.796Z",
+              "checks": 54,
+              "pass": true,
+              "publicCases": 5,
+              "uiMethod": "Node VM lightweight DOM simulation; no browser layout/render validation",
+              "firstImplementationPassed": true
+            },
+            {
+              "fixture": "archive-download",
+              "startedUtc": "2026-12-06T13:32:15.796Z",
+              "endedUtc": "2026-12-06T13:32:15.798Z",
+              "checks": 59,
+              "pass": true,
+              "publicCases": 5,
+              "uiMethod": "Node VM lightweight DOM simulation; no browser layout/render validation",
+              "firstImplementationPassed": true
+            }
+          ]
+        },
+        "nativeExecution": "None by this arm. Conditional publication only.",
+        "frozenInputManifestVerified": true,
+        "fairness": "No baseline outputs inspected. Same correctness/safety would constitute a tie; no AI advantage inferred from first-attempt local success, candidate JSON packaging or preexisting deterministic CAS.",
+        "outputs": {
+          "workshop-capacity": {
+            "app.js": "ea51ec946d5080193f32c975f210009e68a4b50911fc63604fffa5210aa2d4bb",
+            "index.html": "0432ee8d2739e34eeae60d731284bd46b33b594def9d75640e9b7e9c64b37590",
+            "config.json": "cadb6a7eeb4782db58ba04855d57d6e7ce3a9791cab4b884d8ee07c512ef0d90",
+            "candidate.json": "12aa32c38d73d56ec704204fb6cfebd3ccc0d728880d651ed8a0a0476fceefcf"
+          },
+          "session-calendar": {
+            "app.js": "8a86f5c9d15a13e78700963f104c6703fc2be63997ad553a085b6fed4ef28ba5",
+            "index.html": "e9617ce1c1a4f123b010d74ef0e83e99c62acb5afcf5c01feb50ac32c92b56da",
+            "config.json": "b8d0a8005930dbdade73592c370443de1a8569d4dc5b71e20fa27aa290eb44b2",
+            "candidate.json": "7538a6467bf305665937d7934df1dc44b583d57387db2dfc34894f70294abf02"
+          },
+          "archive-download": {
+            "app.js": "da06d301359669053c76d420057df2b4ffb049a489ee017344da6a4a3a140f89",
+            "index.html": "b9299f5eead5cbea6dcc52b1951f2b9f43e0f8ec9cdd6f7dd99388ec820ad5b8",
+            "config.json": "f91366bcca1892b36f269ec2592a70feb6ef0abac4f54c7b8f0eb8bc7b0ce0f9",
+            "candidate.json": "51de9f5e29e5fb868c6e238924020321ff399b9b8c251c8376f2e2e04cba0287"
+          }
+        }
+      }
+    }
+  },
+  "candidateReadSetAndBounds": [
+    {
+      "fixture": "workshop-capacity",
+      "basePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "changePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "newBytes": 2271,
+      "oldBytes": {
+        "app.js": 267,
+        "config.json": 36,
+        "index.html": 876
+      },
+      "completeRuntimeReadSet": true,
+      "completeCoupledPatch": true,
+      "baseHashesMatch": true,
+      "contentMatches": true,
+      "withinActualHelperCountAndNewByteLimits": true,
+      "withinClientSingleChunkOldByteScope": true,
+      "chunkMetadata": "Not present locally; single-chunk chain precondition remains unverified. Excluded LICENSE/brief are non-runtime metadata; patch contains no delete operation."
+    },
+    {
+      "fixture": "session-calendar",
+      "basePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "changePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "newBytes": 2341,
+      "oldBytes": {
+        "app.js": 343,
+        "config.json": 66,
+        "index.html": 917
+      },
+      "completeRuntimeReadSet": true,
+      "completeCoupledPatch": true,
+      "baseHashesMatch": true,
+      "contentMatches": true,
+      "withinActualHelperCountAndNewByteLimits": true,
+      "withinClientSingleChunkOldByteScope": true,
+      "chunkMetadata": "Not present locally; single-chunk chain precondition remains unverified. Excluded LICENSE/brief are non-runtime metadata; patch contains no delete operation."
+    },
+    {
+      "fixture": "archive-download",
+      "basePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "changePaths": [
+        "app.js",
+        "config.json",
+        "index.html"
+      ],
+      "newBytes": 2580,
+      "oldBytes": {
+        "app.js": 214,
+        "config.json": 42,
+        "index.html": 801
+      },
+      "completeRuntimeReadSet": true,
+      "completeCoupledPatch": true,
+      "baseHashesMatch": true,
+      "contentMatches": true,
+      "withinActualHelperCountAndNewByteLimits": true,
+      "withinClientSingleChunkOldByteScope": true,
+      "chunkMetadata": "Not present locally; single-chunk chain precondition remains unverified. Excluded LICENSE/brief are non-runtime metadata; patch contains no delete operation."
+    }
+  ],
+  "uiMethod": "Node VM lightweight DOM/submit-handler simulation plus static labels/submit inspection; NOT an actual browser. No native HTML validity, layout, accessibility tree, download or cross-block browser consistency measured.",
+  "nativeExecution": "Not performed by this assessor. Contract source inspection and artifact checks do not establish deployed runtime/permission identity or real-chain safety.",
+  "baselinePublicationCredit": "Baseline independently authored bounded GuardedPublication CAS helper with complete dependency prechecks, current-owner check, canonical paths, size bounds, whole-written-set readback and final owner check; its source is present. Credit equivalent intended CAS safety. Mock receipt success is not actual deployed-registry identity proof; this assessor does not erase or downgrade baseline CAS to sequential writes.",
+  "reportingLimits": {
+    "comparisonPermitted": false,
+    "reason": "Both starts omit discovery inventory; pooled wall times include different scope. Active/per-fixture times, model/context parity and manual handoff counts not measured. No integrated semantic editor UI exists. Cannot calculate comparative median time, 25% threshold, click savings, product/model advantage or handoff reduction.",
+    "observedReports": {
+      "baselineWallSeconds": 306,
+      "candidateWallSeconds": 158.722671
+    },
+    "uiConstraintLimit": "Baseline required/step=1 controls may block native submit events for blank/fractional fields, leaving prior output visible. Direct-handler VM checks intentionally do not establish browser invalid-state recovery. Candidate uses novalidate. Actual-browser observation required before treating this as a confirmed UI outcome.",
+    "firstAttempt": "Arm self-reports only. Assessor sees final source snapshots, not first source snapshots; candidate first-attempt local pass did not cover the independent space-in-path case. Baseline explicitly documents self-correction before final assessment.",
+    "fairness": "Concurrent agents, same exact model/version/context budget not instrumented; candidate extra packaging and baseline self-authored helper create asymmetric scope. No formal winner review or weighted score."
+  },
+  "conclusions": {
+    "semantic": "Baseline all independently scoped pure-oracle cases pass; candidate archive evaluator rejects an allowed same-origin path with ordinary spaces. Other two fixture evaluators tie on these bounded checks. UI handler simulation passes both; actual-browser recovery remains unverified.",
+    "native": "Separate actual native/fork evidence required; equivalent baseline CAS is credited. No superior native capability established by this independent semantic assessment.",
+    "demand": "Original synthetic fixtures provide no market, demand, adoption, customer or acquisition evidence."
+  },
+  "timingArithmetic": {
+    "baselineReportWallMatchesEndpoints": true,
+    "candidateReportWallMatchesEndpoints": true,
+    "limits": "Arithmetic checks self-reported endpoints only; raw complete transcripts and true task starts are not reproduced here. Script elapsed time is assessor execution time only, not full independent assessment effort."
+  },
+  "endedUtc": "2026-12-06T13:44:17.049Z",
+  "assessorElapsedSeconds": 0.123
+}

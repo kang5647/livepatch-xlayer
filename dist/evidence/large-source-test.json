@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-12-06T14:09:55.453828+00:00",
+  "decision": "provisional technical capacity passes; production not promoted",
+  "tests": [
+    {
+      "name": "253955byte site coupled edit succeeds",
+      "pass": true,
+      "gas": "4000684",
+      "postBytes": 254355
+    },
+    {
+      "name": "immediate inverse restores exact originals",
+      "pass": true,
+      "gas": "3917228"
+    },
+    {
+      "name": "stale90000byte dependency rejects unchanged targets",
+      "pass": true,
+      "gas": "2407486",
+      "receiptStatus": 0
+    }
+  ],
+  "fixtureBytes": 253955,
+  "blockGasLimit": 210000000,
+  "editFractionOfBlock": 0.01905087619047619,
+  "localReadMilliseconds": 232.51883400000042,
+  "limits": [
+    "Local Cancun fork only; no mainnet tx broadcast or current sequencer admission test",
+    "Remote eth_call response/gas caps not established by local reads",
+    "Still symmetric8KiB edits: cannot replace largebundles; production remains32KiB",
+    "No thirdpartycode executed; selfauthoredfixture is inert repeated UTF8bytes",
+    "Native public RPC simulation and gas-admission caps require separate check before deployment claim",
+    "Small production patch cap stays symmetric8192bytes; large monolithic site can be read but not edited by this scope",
+    "No real customer maintenance job or licensed modification tested"
+  ],
+  "hashes": {
+    "charter.json": "b6c31ae96418d52866b99375eeff3664cb60c788840f693963083c3d80b26646",
+    "LivePatchLarge.sol": "be04db55b74a31f8b1a9f9d2f4f2243b5e85f1c592b3486bdfc9c428eab4c809",
+    "run.mjs": "83ab847b4446c9d61de07d48b72cae65eb046b6400360131b02931bfe450ccca",
+    "results.json": "c7102644a87172ae23046ad30951e2811f6dc31d01e6f1b63c78e8af92679c03"
+  }
+}

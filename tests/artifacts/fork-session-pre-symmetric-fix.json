@@ -1,0 +1,175 @@
+{
+  "forkBlock": 77794497,
+  "remoteMethods": {
+    "eth_getBlockByNumber": 1,
+    "eth_getStorageAt": 2,
+    "eth_getBalance": 1,
+    "eth_getTransactionCount": 1,
+    "eth_getCode": 1,
+    "eth_getAccountInfo": 1,
+    "eth_getTransactionReceipt": 1
+  },
+  "tests": [
+    {
+      "name": "own native fixture grant and whole-site patch",
+      "pass": true,
+      "gas": "401819"
+    },
+    {
+      "name": "compiled runtime immutable context verification",
+      "pass": true
+    },
+    {
+      "name": "unchanged dependency drift rejects",
+      "pass": true
+    },
+    {
+      "name": "added unreviewed path rejects",
+      "pass": true
+    },
+    {
+      "name": "fallback drift rejects",
+      "pass": true
+    },
+    {
+      "name": "ttl0 revokes actual registry grant",
+      "pass": true
+    },
+    {
+      "name": "expired operator grant rejects",
+      "pass": true
+    },
+    {
+      "name": "renewed explicit grant restores bounded apply",
+      "pass": true
+    },
+    {
+      "name": "omitted full-site file rejects",
+      "pass": true
+    },
+    {
+      "name": "wrong caller rejects",
+      "pass": true
+    },
+    {
+      "name": "former owner rejected after transfer",
+      "pass": true
+    },
+    {
+      "name": "container binding mismatch rejects deployment",
+      "pass": true
+    },
+    {
+      "name": "native poststate32769rejects with tiny old target",
+      "pass": true
+    },
+    {
+      "name": "native poststate32768 accepted and remains supported",
+      "pass": true,
+      "gas": "2348982"
+    }
+  ],
+  "tokenId": "13",
+  "cpu": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+  "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "fixtureCircuit": "Public REF to existing circuit1; locally minted copy only, not novel circuit",
+  "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b",
+  "openAttempts": [
+    {
+      "name": "open",
+      "success": true
+    }
+  ],
+  "helper": "0x7969c5eD335650692Bc04293B07F5BF2e7A673C0",
+  "rpc": "http://127.0.0.1:18458",
+  "initialSnapshot": {
+    "chainId": 196,
+    "registry": "0xd6efb7adcc9c83dc4924ad56f6a8e4e969b9adb6",
+    "files": [
+      {
+        "path": "index.html",
+        "size": 876,
+        "mime": "text/html",
+        "sha256": "0xfe4fe5ca98d95598e552ef9e21d703100c1e8d7abfeb90bb443f12e3012271e3",
+        "updatedAt": "1796563540",
+        "chunkCount": 1,
+        "content": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>Workshop seats with an explicit waitlist</title><main><h1>Workshop seats with an explicit waitlist</h1><form id=\"form\"><label>Seats already taken <input id=\"used\" type=\"number\" value=\"10\"></label><label>Seats requested <input id=\"requested\" type=\"number\" value=\"3\"></label><button>Check</button></form><output id=\"result\" aria-live=\"polite\"></output></main><script type=\"module\">import {evaluate} from \"./app.js\"; const config=await (await fetch(\"./config.json\")).json();document.getElementById(\"form\").addEventListener(\"submit\",e=>{e.preventDefault();document.getElementById(\"result\").textContent=JSON.stringify(evaluate({used:Number(document.getElementById(\"used\").value),requested:Number(document.getElementById(\"requested\").value)},config));});</script></html>\n",
+        "fingerprint": "0xdb7408db8b27180829c94ca76b66216826e51803f7a235fa201c563d0fc40b2f"
+      },
+      {
+        "path": "app.js",
+        "size": 267,
+        "mime": "text/javascript",
+        "sha256": "0x5102ab6746caeda0ec5261f77c2753960ca2c8bdd7840d5a76fc9ecdbd795da4",
+        "updatedAt": "1796563540",
+        "chunkCount": 1,
+        "content": "export function evaluate(input, config) {\n  const {used, requested}=input;\n  if (![used, requested].every(Number.isInteger)||used<0||requested<1||used>config.capacity) return {status:'invalid'};\n  return {status:used+requested<=config.capacity?'available':'full'};\n}\n",
+        "fingerprint": "0xe39997f8949ea5603ceedf33e815dc73c8b48c3673a11352b06c3c0828713408"
+      },
+      {
+        "path": "config.json",
+        "size": 36,
+        "mime": "application/json",
+        "sha256": "0x9eda9d257be5c3c8008066438bc30774cd1cd0ef762c43ff12e4c08d5b383f3e",
+        "updatedAt": "1796563540",
+        "chunkCount": 1,
+        "content": "{\n  \"schema\": 1,\n  \"capacity\": 12\n}\n",
+        "fingerprint": "0x1a4b3e35cf9dd0030c6639514c5604ff0151072cf73cf8ec9619cb1c3b5482c1"
+      }
+    ],
+    "supported": true,
+    "reason": null,
+    "trust": "Single RPC observation; upgradeable registry trusted. No onchain implementation pin guarantee.",
+    "block": {
+      "number": "0x4a30ce9",
+      "hash": "0xc10627a7474e793639881d8853022f5a1c742f945cbcd923909b43927b39ebe2",
+      "timestamp": "0x6b156254"
+    },
+    "impl": "0xa85c4143d1d4a77f54b8e4ecc9e6d1418afea45f",
+    "cpu": "0x57E9e1111f42F448126A9F12b2b3f99a79dd1A44",
+    "tokenId": "13",
+    "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b",
+    "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "pathCount": 3,
+    "fallback": "index.html",
+    "oldBytes": 1179
+  },
+  "target": {
+    "cpu": "0x57e9e1111f42f448126a9f12b2b3f99a79dd1a44",
+    "tokenId": "13",
+    "container": "0x460d0e458cfF5bCd5861cd7B7352249948a41d5b"
+  },
+  "networkLabel": "LOCAL X Layer fork — not mainnet",
+  "fixtureFiles": [
+    {
+      "path": "index.html",
+      "size": 876,
+      "mime": "text/html",
+      "sha256": "0xfe4fe5ca98d95598e552ef9e21d703100c1e8d7abfeb90bb443f12e3012271e3",
+      "updatedAt": "1796563540",
+      "chunkCount": 1,
+      "content": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>Workshop seats with an explicit waitlist</title><main><h1>Workshop seats with an explicit waitlist</h1><form id=\"form\"><label>Seats already taken <input id=\"used\" type=\"number\" value=\"10\"></label><label>Seats requested <input id=\"requested\" type=\"number\" value=\"3\"></label><button>Check</button></form><output id=\"result\" aria-live=\"polite\"></output></main><script type=\"module\">import {evaluate} from \"./app.js\"; const config=await (await fetch(\"./config.json\")).json();document.getElementById(\"form\").addEventListener(\"submit\",e=>{e.preventDefault();document.getElementById(\"result\").textContent=JSON.stringify(evaluate({used:Number(document.getElementById(\"used\").value),requested:Number(document.getElementById(\"requested\").value)},config));});</script></html>\n",
+      "fingerprint": "0xdb7408db8b27180829c94ca76b66216826e51803f7a235fa201c563d0fc40b2f"
+    },
+    {
+      "path": "app.js",
+      "size": 267,
+      "mime": "text/javascript",
+      "sha256": "0x5102ab6746caeda0ec5261f77c2753960ca2c8bdd7840d5a76fc9ecdbd795da4",
+      "updatedAt": "1796563540",
+      "chunkCount": 1,
+      "content": "export function evaluate(input, config) {\n  const {used, requested}=input;\n  if (![used, requested].every(Number.isInteger)||used<0||requested<1||used>config.capacity) return {status:'invalid'};\n  return {status:used+requested<=config.capacity?'available':'full'};\n}\n",
+      "fingerprint": "0xe39997f8949ea5603ceedf33e815dc73c8b48c3673a11352b06c3c0828713408"
+    },
+    {
+      "path": "config.json",
+      "size": 36,
+      "mime": "application/json",
+      "sha256": "0x9eda9d257be5c3c8008066438bc30774cd1cd0ef762c43ff12e4c08d5b383f3e",
+      "updatedAt": "1796563540",
+      "chunkCount": 1,
+      "content": "{\n  \"schema\": 1,\n  \"capacity\": 12\n}\n",
+      "fingerprint": "0x1a4b3e35cf9dd0030c6639514c5604ff0151072cf73cf8ec9619cb1c3b5482c1"
+    }
+  ]
+}

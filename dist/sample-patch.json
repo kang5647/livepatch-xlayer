@@ -1,0 +1,20 @@
+{
+  "replacements": [
+    {
+      "path": "index.html",
+      "content": "<!doctype html>\n<html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width\"><title>Workshop seats with an explicit waitlist</title>\n<main><h1>Workshop seats with an explicit waitlist</h1><form id=\"form\" novalidate><label>Seats already taken <input id=\"used\" type=\"number\" value=\"10\"></label><label>Seats requested <input id=\"requested\" type=\"number\" value=\"3\"></label><label>Already waiting <input id=\"alreadyWaiting\" type=\"number\" value=\"1\"></label><button>Check</button></form><output id=\"result\" aria-live=\"polite\"></output></main>\n<script type=\"module\">\nimport {evaluate} from './app.js';\nlet config = null;\ntry { config = await (await fetch('./config.json')).json(); } catch { /* Invalid configuration is shown on submit. */ }\nconst result = document.getElementById('result');\nconst number = id => { const raw = document.getElementById(id).value; return raw.trim() === '' ? NaN : Number(raw); };\ndocument.getElementById('form').addEventListener('submit', event => {\n  event.preventDefault();\n  const value = evaluate({used: number('used'), requested: number('requested'), alreadyWaiting: number('alreadyWaiting')}, config);\n  result.textContent = value.status === 'invalid' ? 'Invalid input or configuration.' : `Status: ${value.status}. Available seats: ${value.freeSeats}. Available waitlist slots: ${value.freeWaitlist}.`;\n});\n</script></html>\n",
+      "mime": "text/html"
+    },
+    {
+      "path": "app.js",
+      "content": "export function evaluate(input, config) {\n  const invalid = {status: 'invalid'};\n  if (!config || config.schema !== 2 || ![config.capacity, config.waitlistCapacity].every(Number.isSafeInteger) || config.capacity < 0 || config.waitlistCapacity < 0) return invalid;\n  if (!input || ![input.used, input.requested, input.alreadyWaiting].every(Number.isSafeInteger)) return invalid;\n  const {used, requested, alreadyWaiting} = input;\n  if (used < 0 || used > config.capacity || requested < 1 || alreadyWaiting < 0 || alreadyWaiting > config.waitlistCapacity) return invalid;\n  const freeSeats = config.capacity - used, freeWaitlist = config.waitlistCapacity - alreadyWaiting;\n  const status = requested <= freeSeats ? 'available' : requested <= freeWaitlist ? 'waitlist' : 'unavailable';\n  return {status, freeSeats, freeWaitlist};\n}\n",
+      "mime": "text/javascript"
+    },
+    {
+      "path": "config.json",
+      "content": "{\n  \"schema\": 2,\n  \"capacity\": 12,\n  \"waitlistCapacity\": 5\n}\n",
+      "mime": "application/json"
+    }
+  ],
+  "reason": "Recorded synthetic example: add a bounded waitlist. This loads saved files, not a new AI response."
+}
